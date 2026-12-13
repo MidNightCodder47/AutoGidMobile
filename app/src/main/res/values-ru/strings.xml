@@ -4,4 +4,8 @@
     <string name="app_quote">Ваша машина - ваша история.</string>
     <string name="label_fragment_garage">Ваш гараж.</string>
     <string name="app_garage_menu">Гараж</string>
+    <string name="btn_add_car">+ Добавить Авто</string>
+    <string name="frag_garage">Гараж</string>
+    <string name="frag_settings">Настройки</string>
+    <string name="frag_map">карты</string>
 </resources>
