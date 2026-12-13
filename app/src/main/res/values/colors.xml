@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_night_col">#00272B</color>
+    <color name="background_light_col">#B9BABA</color>
+    <color name="widgets_col">#E0ff4f</color>
+
+
+    <color name="bot_nav_view_col">#44000000</color>
+</resources>

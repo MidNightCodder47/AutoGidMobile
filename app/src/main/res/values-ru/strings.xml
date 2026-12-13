@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Автогид</string>
+    <string name="app_quote">Ваша машина - ваша история.</string>
+    <string name="label_fragment_garage">Ваш гараж.</string>
+    <string name="app_garage_menu">Гараж</string>
+</resources>

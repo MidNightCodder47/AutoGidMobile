@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AutoGid</string>
+    <string name="app_quote">Your car - your story.</string>
+    <string name="label_fragment_garage">Your garage.</string>
+
+    <string name="app_garage_menu">Garage</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

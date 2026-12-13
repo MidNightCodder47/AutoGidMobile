@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="fragment_label_style" parent="Widget.MaterialComponents.TextView">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:gravity">center_horizontal</item>
+
+    </style>
+
+
+</resources>
