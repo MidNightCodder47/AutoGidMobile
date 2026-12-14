@@ -5,6 +5,7 @@
     <color name="background_night_col">#00272B</color>
     <color name="background_light_col">#B9BABA</color>
     <color name="widgets_col">#E0ff4f</color>
+    <color name="del_button">#FA1F1F</color>
 
 
     <color name="bot_nav_view_col">#44000000</color>

@@ -7,5 +7,10 @@
     <string name="btn_add_car">+ Добавить Авто</string>
     <string name="frag_garage">Гараж</string>
     <string name="frag_settings">Настройки</string>
-    <string name="frag_map">карты</string>
+    <string name="frag_map">Карты</string>
+    <string name="car_mileage">Пробег</string>
+    <string name="car_maintenance">Последнее ТО</string>
+    <string name="car_name">Авто</string>
+    <string name="button_save">Сохранить</string>
+    <string name="button_delete">удалить</string>
 </resources>

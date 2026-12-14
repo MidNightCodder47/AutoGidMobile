@@ -24,4 +24,9 @@
     <string name="frag_garage">Garage</string>
     <string name="frag_settings">Settings</string>
     <string name="frag_map">Map</string>
+    <string name="car_mileage">Mileage</string>
+    <string name="car_maintenance">Last maintenance</string>
+    <string name="car_name">Automobile</string>
+    <string name="button_save">Save</string>
+    <string name="button_delete">delete</string>
 </resources>

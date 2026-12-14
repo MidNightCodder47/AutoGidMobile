@@ -1,6 +1,10 @@
 plugins {
     alias(libs.plugins.android.application)
+
     alias(libs.plugins.google.android.libraries.mapsplatform.secrets.gradle.plugin)
+    id("kotlin-parcelize")
+    id("com.google.devtools.ksp") version "2.3.6"
+
 }
 
 android {
@@ -30,12 +34,18 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    buildFeatures{
+    buildFeatures {
         viewBinding = true
     }
 }
 
 dependencies {
+    val roomVersion = "2.8.5" // Актуальная стабильная ветка 2.x
+
+    implementation("androidx.room:room-runtime:2.8.5")
+    implementation("androidx.room:room-ktx:2.8.5") // Поддержка корутин и Flow
+
+    ksp("androidx.room:room-compiler:2.8.5")
 
     implementation("com.yandex.android:maps.mobile:4.45.0-lite")
 
@@ -52,4 +62,5 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
+    testImplementation(kotlin("test"))
 }
