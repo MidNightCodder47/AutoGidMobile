@@ -29,4 +29,8 @@
     <string name="car_name">Automobile</string>
     <string name="button_save">Save</string>
     <string name="button_delete">delete</string>
+    <string name="button_map_me">Me</string>
+    <string name="text_change_lang">Language</string>
+    <string name="btn_ru" translatable="false">ru</string>
+    <string name="btn_en" translatable="false">en</string>
 </resources>

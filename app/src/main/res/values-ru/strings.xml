@@ -13,4 +13,8 @@
     <string name="car_name">Авто</string>
     <string name="button_save">Сохранить</string>
     <string name="button_delete">удалить</string>
+    <string name="button_map_me">Я</string>
+    <string name="text_change_lang">Язык</string>
+
+
 </resources>

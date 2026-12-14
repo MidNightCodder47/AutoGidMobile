@@ -5,6 +5,8 @@ import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import com.example.autogid.databinding.FragmentSettingsBinding
 
 class SettingsFragment : Fragment() {
@@ -15,6 +17,13 @@ class SettingsFragment : Fragment() {
 
 
 
+    private fun changeLanguage(language:String){
+        val locale = LocaleListCompat.forLanguageTags(language)
+        AppCompatDelegate.setApplicationLocales(locale)
+    }
+
+
+
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
@@ -22,6 +31,16 @@ class SettingsFragment : Fragment() {
     ): View? {
         _binding = FragmentSettingsBinding.inflate(inflater, container, false)
         return binding.root
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        binding.btnEn.setOnClickListener {
+            changeLanguage("en")
+        }
+        binding.btnRu.setOnClickListener {
+            changeLanguage("ru")
+        }
     }
 
     override fun onDestroyView() {

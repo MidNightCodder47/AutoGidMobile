@@ -12,6 +12,7 @@ import androidx.lifecycle.lifecycleScope
 import com.example.autogid.databinding.FragmentCarDetailsBinding
 import com.example.autogid.databinding.FragmentGarageBinding
 import kotlinx.coroutines.launch
+import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Locale
 
@@ -56,6 +57,31 @@ class CarDetailsFragment() : Fragment() {
         }
 
         binding.tvCarname.text = selectedCar.name
+        binding.etMileage.setText(selectedCar.mileage)
+        val dateFormat = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault())
+        binding.etdMaintenance.setText(dateFormat.format(selectedCar.date_of_maintenance))
+        binding.editTextTextMultiLine.setText(selectedCar.description)
+
+        binding.button.setOnClickListener {
+            val updatedMileage = binding.etMileage.text.toString()
+            val updatedDate = binding.etdMaintenance.text.toString()
+            val updatedDescription = binding.editTextTextMultiLine.text.toString()
+
+            val updatedCarEntity = CarsEntity(
+                id = selectedCar.id,
+                name = selectedCar.name,
+                mileage = updatedMileage,
+                date_of_maintenance = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()).parse(updatedDate),
+                description = updatedDescription
+            )
+            viewLifecycleOwner.lifecycleScope.launch {
+                carDao.update(updatedCarEntity)
+                Toast.makeText(requireContext(), "Данные обновлены", Toast.LENGTH_SHORT).show()
+                parentFragmentManager.popBackStack()
+            }
+
+        }
+
         binding.etdMaintenance.setOnClickListener {
             showDatePicker()
         }
