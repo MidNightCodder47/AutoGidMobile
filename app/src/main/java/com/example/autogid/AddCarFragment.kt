@@ -9,7 +9,6 @@ import android.view.ViewGroup
 import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
 import com.example.autogid.databinding.FragmentAddCarBinding
-import com.example.autogid.databinding.FragmentCarDetailsBinding
 import kotlinx.coroutines.launch
 import java.util.Calendar
 import java.util.Date

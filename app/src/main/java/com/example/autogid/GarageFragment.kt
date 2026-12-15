@@ -5,15 +5,11 @@ import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.LinearLayout
 import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.autogid.databinding.FragmentGarageBinding
-import com.example.autogid.databinding.FragmentSettingsBinding
-import com.google.android.play.core.integrity.e
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.selects.select
 
 class GarageFragment : Fragment() {
 

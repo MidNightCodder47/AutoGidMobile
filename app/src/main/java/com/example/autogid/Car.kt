@@ -1,6 +1,5 @@
 package com.example.autogid
 
-import android.os.Parcelable
 import java.io.Serializable
 
 
