@@ -33,4 +33,9 @@
     <string name="text_change_lang">Language</string>
     <string name="btn_ru" translatable="false">ru</string>
     <string name="btn_en" translatable="false">en</string>
+    <string name="marksfilter_All">All</string>
+    <string name="marksfilter_carwash">Car wash</string>
+    <string name="marksfilter_service">Service</string>
+    <string name="warning_fill_all_info">Fill all information</string>
+    <string name="warning_car_added">Car added</string>
 </resources>

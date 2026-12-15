@@ -75,6 +75,7 @@ class MappingFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        // Adding test data
         viewLifecycleOwner.lifecycleScope.launch {
             TestData.insertTestPoints(requireContext())
         }
@@ -85,7 +86,7 @@ class MappingFragment : Fragment() {
         val database = AppDatabase.getDatabase(requireContext())
         val repository = ServicePointRepository(database.servicePointDao())
 
-        // Начальная позиция карты
+        // base map position - moscow
         binding.mapView.mapWindow.map.move(
             CameraPosition(
                 Point(55.7558, 37.6173),
@@ -98,7 +99,7 @@ class MappingFragment : Fragment() {
         setupLocationButton()
         setupFilter()
 
-        // Получаем точки из Room
+        // get points from db and draw them
         viewLifecycleOwner.lifecycleScope.launch {
             repository.getAllPoints().collect { points ->
                 allPoints = points
@@ -107,7 +108,7 @@ class MappingFragment : Fragment() {
         }
     }
 
-    // Кнопка определения местоположения
+    // button - find me
     private fun setupLocationButton() {
         binding.btnMe.setOnClickListener {
 
@@ -158,12 +159,12 @@ class MappingFragment : Fragment() {
                     CameraPosition(point, 14.0f, 0.0f, 0.0f)
                 )
 
-                // Удаляем предыдущую метку пользователя
+                // deleting previous point
                 userPlacemark?.let {
                     binding.mapView.mapWindow.map.mapObjects.remove(it)
                 }
 
-                // Создаём новую метку
+                // Adding new point
                 userPlacemark =
                     binding.mapView.mapWindow.map.mapObjects.addPlacemark().apply {
 
@@ -199,9 +200,13 @@ class MappingFragment : Fragment() {
     private fun setupFilter() {
 
         val items = listOf(
-            "Все точки",
-            "Автомойки",
-            "Автосервисы"
+            getString(R.string.marksfilter_All),
+            getString(R.string.marksfilter_carwash),
+            getString(R.string.marksfilter_service)
+
+//            "@strings/",
+//            "Автомойки",
+//            "Автосервисы"
         )
 
         val adapter = ArrayAdapter(

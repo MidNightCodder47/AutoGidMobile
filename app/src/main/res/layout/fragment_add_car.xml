@@ -12,15 +12,16 @@
 
         <ImageView
             android:id="@+id/iv_photo"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/ib_exit"
             android:layout_width="0dp"
             android:layout_height="150dp"
             android:layout_marginStart="8dp"
             android:layout_marginTop="16dp"
             android:layout_marginEnd="8dp"
-            android:src="@drawable/base_car_icon" />
+            android:src="@drawable/base_car_icon"
+            android:tint="@color/widgets_col"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ib_exit" />
 
         <TextView
             android:id="@+id/tv_name"
@@ -100,20 +101,20 @@
             android:background="@drawable/stroke_bnv"
             android:gravity="center"
             android:inputType="text"
-            android:text="TextView"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/iv_photo" />
 
         <ImageButton
             android:id="@+id/ib_exit"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:background="@android:color/transparent"
             android:cropToPadding="false"
             android:scaleType="centerCrop"
-            android:src="@drawable/ic_cross" />
+            android:src="@drawable/ic_cross"
+            android:tint="@color/widgets_col"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
         <EditText
             android:id="@+id/editTextTextMultiLine"

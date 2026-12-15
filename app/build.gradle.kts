@@ -39,11 +39,15 @@ android {
     }
 }
 
+
 dependencies {
-    val roomVersion = "2.8.5" // Актуальная стабильная ветка 2.x
+
+    implementation("androidx.core:core-splashscreen:1.0.1")
+
+    val roomVersion = "2.8.5"
 
     implementation("androidx.room:room-runtime:2.8.5")
-    implementation("androidx.room:room-ktx:2.8.5") // Поддержка корутин и Flow
+    implementation("androidx.room:room-ktx:2.8.5")
 
     ksp("androidx.room:room-compiler:2.8.5")
 

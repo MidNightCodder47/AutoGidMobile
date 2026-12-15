@@ -40,12 +40,18 @@ class AddCarFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        // exit btn
         binding.ibExit.setOnClickListener {
             parentFragmentManager.beginTransaction().replace(R.id.fcv, GarageFragment()).commit()
         }
+
+        // open calendar
         binding.etdMaintenance.setOnClickListener {
             showDatePicker()
         }
+
+
         val db = AppDatabase.getDatabase(requireContext())
         val carDao = db.DAO()
 
@@ -57,7 +63,7 @@ class AddCarFragment : Fragment() {
 
 
             if (name.isEmpty() || mileage.isEmpty()) {
-                Toast.makeText(requireContext(), "Заполните название и пробег", Toast.LENGTH_SHORT).show()
+                Toast.makeText(requireContext(), getString(R.string.warning_fill_all_info), Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
@@ -69,10 +75,10 @@ class AddCarFragment : Fragment() {
             )
 
             viewLifecycleOwner.lifecycleScope.launch {
-                carDao.insert(newCar) // убедитесь, что метод в DAO называется insert
-                Toast.makeText(requireContext(), "Машина добавлена", Toast.LENGTH_SHORT).show()
+                carDao.insert(newCar)
+                Toast.makeText(requireContext(), getString(R.string.warning_car_added), Toast.LENGTH_SHORT).show()
 
-                // Возвращаемся обратно в гараж после сохранения
+
                 parentFragmentManager.beginTransaction()
                     .replace(R.id.fcv, GarageFragment())
                     .commit()

@@ -58,8 +58,11 @@ class CarDetailsFragment() : Fragment() {
 
         binding.tvCarname.text = selectedCar.name
         binding.etMileage.setText(selectedCar.mileage)
+
         val dateFormat = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault())
+
         binding.etdMaintenance.setText(dateFormat.format(selectedCar.date_of_maintenance))
+
         binding.editTextTextMultiLine.setText(selectedCar.description)
 
         binding.button.setOnClickListener {

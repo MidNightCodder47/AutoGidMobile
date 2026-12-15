@@ -15,6 +15,11 @@
     <string name="button_delete">удалить</string>
     <string name="button_map_me">Я</string>
     <string name="text_change_lang">Язык</string>
+    <string name="marksfilter_All">Все</string>
+    <string name="marksfilter_carwash">Автомойка</string>
+    <string name="marksfilter_service">Автосервис</string>
+    <string name="warning_fill_all_info">Заполните все поля</string>
+    <string name="warning_car_added">Машина добавлена</string>
 
 
 </resources>

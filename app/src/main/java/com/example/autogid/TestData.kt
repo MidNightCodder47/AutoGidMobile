@@ -13,12 +13,11 @@ object TestData {
                 .getDatabase(context)
                 .servicePointDao()
 
-            // Проверяем, есть ли уже записи
+
             if (dao.getPointsCount() > 0) return@withContext
 
             val points = listOf(
 
-                // Автомойки
                 ServicePointEntity(
                     name = "Автомойка №1",
                     latitude = 55.7558,
@@ -43,7 +42,7 @@ object TestData {
                     address = "Москва, Замоскворечье"
                 ),
 
-                // Автосервисы
+
                 ServicePointEntity(
                     name = "Автосервис №1",
                     latitude = 55.7500,

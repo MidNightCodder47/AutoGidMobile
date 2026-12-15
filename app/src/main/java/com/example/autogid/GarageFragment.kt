@@ -76,7 +76,7 @@ class GarageFragment : Fragment() {
 
                     Toast.makeText(
                         requireContext(),
-                        "Выбрана: ${selectedCar.name}",
+                        "${selectedCar.name}",
                         Toast.LENGTH_SHORT
                     ).show()
                 }

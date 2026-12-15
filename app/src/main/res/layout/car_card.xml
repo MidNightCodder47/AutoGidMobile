@@ -4,7 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="12dp">
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="20dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -22,6 +23,7 @@
             android:layout_marginTop="8dp"
             android:layout_marginRight="12dp"
             android:layout_marginBottom="8dp"
+            android:tint="@color/widgets_col"
             app:srcCompat="@drawable/base_car_icon" />
 
         <LinearLayout
